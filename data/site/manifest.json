@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-10-20T22:27:22Z",
- "run_id": "gh-39508179808",
+ "generated_at": "2026-12-05T19:05:17Z",
+ "run_id": "gh-47557480582",
  "primary_view": "1440p_raster",
  "views": [
   "1080p_raster",
@@ -12,24 +12,24 @@
  ],
  "gpu_count": 62,
  "ranked_counts": {
-  "1080p_raster": 18,
-  "1080p_rt": 18,
-  "1440p_raster": 25,
-  "1440p_rt": 18,
-  "4k_raster": 18,
-  "4k_rt": 18
+  "1080p_raster": 15,
+  "1080p_rt": 15,
+  "1440p_raster": 19,
+  "1440p_rt": 15,
+  "4k_raster": 15,
+  "4k_rt": 15
  },
  "zones": {
   "1080p_raster": {
    "mode": "percentile",
-   "great_max": 5.41,
-   "fair_max": 7.29,
+   "great_max": 6.57,
+   "fair_max": 9.93,
    "min_fps": 60.0
   },
   "1080p_rt": {
    "mode": "percentile",
-   "great_max": 11.94,
-   "fair_max": 13.79,
+   "great_max": 13.26,
+   "fair_max": 17.4,
    "min_fps": 45.0
   },
   "1440p_raster": {
@@ -40,20 +40,20 @@
   },
   "1440p_rt": {
    "mode": "percentile",
-   "great_max": 17.06,
-   "fair_max": 21.98,
+   "great_max": 20.96,
+   "fair_max": 33.17,
    "min_fps": 40.0
   },
   "4k_raster": {
    "mode": "percentile",
-   "great_max": 15.98,
-   "fair_max": 19.79,
+   "great_max": 17.95,
+   "fair_max": 24.16,
    "min_fps": 40.0
   },
   "4k_rt": {
    "mode": "percentile",
-   "great_max": 31.39,
-   "fair_max": 35.54,
+   "great_max": 40.0,
+   "fair_max": 47.36,
    "min_fps": 30.0
   }
  },
@@ -494,7 +494,7 @@
    "name": "Manual price overrides",
    "url": "https://github.com/SiliconValueIndex/siliconvalueindex/blob/main/data/reference/price_overrides.csv",
    "kind": "prices",
-   "fetched_at": "2026-10-20T22:27:22Z"
+   "fetched_at": "2026-12-05T19:05:17Z"
   }
  ],
  "anomalies": [
@@ -516,44 +516,6 @@
   }
  ],
  "unresolved": [
-  {
-   "source": "newegg",
-   "raw_name": "PNY Technologies NVIDIA RTX A1000 Professional Graphics Board NVIDIA RTX A1000 Small Form Factor NVIDIA Ampere Architecture 8GB GDDR6 GPU Memory",
-   "canonical": "pny technologies rtx a1000 professional graphics board rtx a1000 small form factor ampere architecture 8gb gddr6 gpu memory",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     63.63636363636363
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     63.63636363636363
-    ],
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Lenovo NVIDIA RTX A400 Graphic Card - 4 GB GDDR6 - 4 x Mini DisplayPort - Mini DisplayPort",
-   "canonical": "lenovo rtx a400 graphic card 4gb gddr6 4 x mini displayport mini displayport",
-   "candidates": [
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2070",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2080",
-     54.54545454545455
-    ]
-   ]
-  },
   {
    "source": "newegg",
    "raw_name": "Waste King Garbage Disposal Air Switch Base and Control Unit - ARC-4200",
@@ -608,25 +570,6 @@
     [
      "nvidia-rtx-2060-super",
      22.98850574712644
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Battery for HP iPAQ RX1900 35H00063-00M 399858-001 HSTNN-H09C-WL PE2018AS 1200mA",
-   "canonical": "battery for hp ipaq rx1900 35h00063 00m 399858 001 hstnn h09c wl pe2018as 1200ma",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     23.15789473684211
-    ],
-    [
-     "nvidia-rtx-3080-12gb",
-     21.505376344086017
-    ],
-    [
-     "nvidia-rtx-3080",
-     21.505376344086017
     ]
    ]
   },
@@ -733,25 +676,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Quartet ARC2414 Magnetic Dry Erase Board, Painted Steel, 14 x 24, White/Aluminum Frame",
-   "canonical": "quartet arc2414 magnetic dry erase board, painted steel, 14 x 24, white/aluminum frame",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     21.359223300970868
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     17.821782178217816
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     17.647058823529406
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "Stens 265-473 Belt Fits Cub Cadet 954-04055 GT2042 GT2050 GT2148 GT2554 GTX2154",
    "canonical": "stens 265 473 belt fits cub cadet 954 04055 gt2042 gt2050 gt2148 gt2554 gtx2154",
    "candidates": [
@@ -771,65 +695,46 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Gold 6246 (24 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A1000 8GB Graphics,...",
-   "canonical": "dell precision 7920 rack server, dual xeon gold 6246 (24 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a1000 8gb graphics,...",
+   "raw_name": "3D MAXpider Compatible with LEXUS RX 2023-2025 KAGU BLACK FOLDABLE CARGO",
+   "canonical": "3d maxpider compatible with lexus rx 2023 2025 kagu black foldable cargo",
    "candidates": [
     [
-     "nvidia-rtx-4060-ti-8gb",
-     63.63636363636363
+     "amd-rx-6600",
+     44.44444444444444
     ],
     [
-     "nvidia-rtx-5060-ti-8gb",
-     63.63636363636363
+     "amd-rx-6800",
+     44.44444444444444
     ],
     [
-     "nvidia-rtx-2060",
-     54.54545454545455
+     "amd-rx-7600",
+     44.44444444444444
     ]
    ]
   },
   {
    "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Gold 6246 (24 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4000 16GB Graphics,...",
-   "canonical": "dell precision 7920 rack server, dual xeon gold 6246 (24 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4000 16gb graphics,...",
+   "raw_name": "3D MAXpider Compatible with LEXUS RX 2023-2025 KAGU BLACK SEATBACK PROTECTOR",
+   "canonical": "3d maxpider compatible with lexus rx 2023 2025 kagu black seatback protector",
    "candidates": [
     [
-     "nvidia-rtx-4060-ti-16gb",
-     66.66666666666666
+     "amd-rx-6600",
+     44.44444444444444
     ],
     [
-     "nvidia-rtx-5060-ti-16gb",
-     66.66666666666666
+     "amd-rx-6800",
+     44.44444444444444
     ],
     [
-     "nvidia-rtx-2060",
-     54.54545454545455
+     "amd-rx-7600",
+     44.44444444444444
     ]
    ]
   },
   {
    "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Gold 6246 (24 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4500 20GB Graphics,...",
-   "canonical": "dell precision 7920 rack server, dual xeon gold 6246 (24 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4500 20gb graphics,...",
-   "candidates": [
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2070",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2080",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Gold 6246 (24 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX 4000 ADA 20GB Graphics,...",
-   "canonical": "dell precision 7920 rack server, dual xeon gold 6246 (24 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx 4000 ada 20gb graphics,...",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A1000 8GB, Windows...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a1000 8gb, windows...",
    "candidates": [
     [
      "nvidia-rtx-2060",
@@ -847,8 +752,8 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Gold 6246 (24 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A5000 24GB Graphics,...",
-   "canonical": "dell precision 7920 rack server, dual xeon gold 6246 (24 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a5000 24gb graphics,...",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4000 16GB,...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4000 16gb,...",
    "candidates": [
     [
      "nvidia-rtx-2060",
@@ -866,8 +771,8 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Gold 6246 (24 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A6000 48GB Graphics,...",
-   "canonical": "dell precision 7920 rack server, dual xeon gold 6246 (24 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a6000 48gb graphics,...",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4500 20GB,...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4500 20gb,...",
    "candidates": [
     [
      "nvidia-rtx-2060",
@@ -885,103 +790,8 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260M (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A1000 8GB,...",
-   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260m (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a1000 8gb,...",
-   "candidates": [
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2070",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2080",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260M (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX 4000 ADA 20GB,...",
-   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260m (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx 4000 ada 20gb,...",
-   "candidates": [
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2070",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2080",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260M (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4000 16GB,...",
-   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260m (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4000 16gb,...",
-   "candidates": [
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2070",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2080",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260M (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4500 20GB,...",
-   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260m (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4500 20gb,...",
-   "candidates": [
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2070",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2080",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260M (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A5000 24GB,...",
-   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260m (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a5000 24gb,...",
-   "candidates": [
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2070",
-     54.54545454545455
-    ],
-    [
-     "nvidia-rtx-2080",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260M (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A6000 48GB,...",
-   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260m (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a6000 48gb,...",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A5000 24GB,...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a5000 24gb,...",
    "candidates": [
     [
      "nvidia-rtx-2060",
@@ -1113,33 +923,134 @@
   },
   {
    "source": "newegg",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 768GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4000 16GB, Windows...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 768gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4000 16gb, windows...",
+   "candidates": [
+    [
+     "nvidia-rtx-2060",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2070",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2080",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 768GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX 4000 ADA 20GB,...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 768gb ram, 4x 4tb 2.5' ssd, raid 5, rtx 4000 ada 20gb,...",
+   "candidates": [
+    [
+     "nvidia-rtx-2060",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2070",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2080",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 768GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A4500 20GB, Windows...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 768gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a4500 20gb, windows...",
+   "candidates": [
+    [
+     "nvidia-rtx-2060",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2070",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2080",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Platinum 8260 (48 Cores Total), 768GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX A5000 24GB, Windows...",
+   "canonical": "dell precision 7920 rack server, dual xeon platinum 8260 (48 cores total), 768gb ram, 4x 4tb 2.5' ssd, raid 5, rtx a5000 24gb, windows...",
+   "candidates": [
+    [
+     "nvidia-rtx-2060",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2070",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2080",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
    "raw_name": "Thermaltake CL-W254-CU00SW-A Pacific V-RTX 2070 Plus (ASUS ROG)",
    "canonical": "thermaltake cl-w254-cu00sw-a pacific v-rtx 2070 plus (asus rog)",
    "candidates": []
   },
   {
    "source": "newegg",
-   "raw_name": "Synology 60-bay Rackmount High Density Storage Expansion Unit (Diskless) RX6025SAS",
-   "canonical": "synology 60 bay rackmount high density storage expansion unit (diskless) rx6025sas",
+   "raw_name": "Lenovo ThinkPad P1 Gen 4 Intel i7-11850H, 16'' WQXGA (2560 x 1600), 64GB RAM, 1TB SSD, NVIDIA RTX A2000, X-rite, Backlit KYB, Fingerprint Reader,...",
+   "canonical": "lenovo thinkpad p1 gen 4 i7 11850h, 16'' wqxga (2560 x 1600), 64gb ram, 1tb ssd, rtx a2000, x rite, backlit kyb, fingerprint reader,...",
    "candidates": [
     [
-     "nvidia-rtx-4060-ti-8gb",
-     22.680412371134025
+     "nvidia-rtx-2060",
+     54.54545454545455
     ],
     [
-     "nvidia-rtx-5060-ti-8gb",
-     22.680412371134025
+     "nvidia-rtx-2070",
+     54.54545454545455
     ],
     [
-     "nvidia-rtx-4060-ti-16gb",
-     20.40816326530613
+     "nvidia-rtx-2080",
+     54.54545454545455
     ]
    ]
   },
   {
    "source": "newegg",
-   "raw_name": "Alphacool Spare Parts for Eisblock RTX 4090 Reference Design (13442)",
-   "canonical": "alphacool spare parts for eisblock rtx 4090 reference design (13442)",
+   "raw_name": "Watercool Mounting Material for HEATKILLER IV Radeon RX 5700 / XT (79618)",
+   "canonical": "watercool mounting material for heatkiller iv rx 5700 / xt (79618)",
+   "candidates": [
+    [
+     "amd-rx-6500-xt",
+     66.66666666666666
+    ],
+    [
+     "amd-rx-6600-xt",
+     66.66666666666666
+    ],
+    [
+     "amd-rx-6700-xt",
+     66.66666666666666
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Watercool Mounting Material for HEATKILLER IV ASUS RTX 2080Ti STRIX (79620)",
+   "canonical": "watercool mounting material for heatkiller iv asus rtx 2080ti strix (79620)",
+   "candidates": []
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Alphacool Spare Parts for Eisblock RTX 4090 Reference Design, Black (13442)",
+   "canonical": "alphacool spare parts for eisblock rtx 4090 reference design, black (13442)",
    "candidates": []
   },
   {
@@ -1207,31 +1118,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "RT134012 RT134024 RX134024 Power Relay 12A 250VAC 4 Pins(RT134012)",
-   "canonical": "rt134012 rt134024 rx134024 power relay 12a 250vac 4 pins(rt134012)",
-   "candidates": [
-    [
-     "nvidia-rtx-3080-12gb",
-     25.31645569620254
-    ],
-    [
-     "nvidia-rtx-3080",
-     25.31645569620254
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     24.390243902439025
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Watercool HEATKILLER V ULTRA for RTX 5090 ASUS TUF ACRYL Ni-Bl aRGB (15686)",
-   "canonical": "watercool heatkiller v ultra for rtx 5090 asus tuf acryl ni-bl argb (15686)",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
    "raw_name": "Bitspower Nvidia GTX 1060 Reference Acrylic (Clear)",
    "canonical": "bitspower gtx 1060 reference acrylic (clear)",
    "candidates": [
@@ -1275,25 +1161,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Rain X RX30222 22-in Weatherbeater Wiper Blade",
-   "canonical": "rain x rx30222 22 in weatherbeater wiper blade",
-   "candidates": [
-    [
-     "nvidia-rtx-3080-12gb",
-     30.508474576271183
-    ],
-    [
-     "nvidia-rtx-2060-super",
-     30.0
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     30.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "Synology RX1217RP Redundant Power Expansion for RackStation (Diskless)",
    "canonical": "synology rx1217rp redundant power expansion for rackstation (diskless)",
    "candidates": [
@@ -1332,20 +1199,20 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Synology 12-Bay Rackmount Storage Expansion Unit RX1223RP (Diskless)",
-   "canonical": "synology 12 bay rackmount storage expansion unit rx1223rp (diskless)",
+   "raw_name": "Synology 60-bay Rackmount High Density Storage Expansion Unit (Diskless) RX6025SAS",
+   "canonical": "synology 60 bay rackmount high density storage expansion unit (diskless) rx6025sas",
    "candidates": [
     [
-     "nvidia-rtx-4060-ti-16gb",
-     23.80952380952381
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     23.80952380952381
-    ],
-    [
      "nvidia-rtx-4060-ti-8gb",
-     21.686746987951807
+     22.680412371134025
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     22.680412371134025
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     20.40816326530613
     ]
    ]
   },
@@ -1422,6 +1289,44 @@
     [
      "nvidia-rtx-2060-super",
      17.32283464566929
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "10G BIDI SFP+ Fiber Optic Transceiver, Tx1550nm / Rx1490nm, SMF 80KM, Compatible SFP Module (Commercial Temperature)",
+   "canonical": "10g bidi sfp+ fiber optic transceiver, tx1550nm / rx1490nm, smf 80km, compatible sfp module (commercial temperature)",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     21.05263157894737
+    ],
+    [
+     "nvidia-rtx-2080-super",
+     18.461538461538467
+    ],
+    [
+     "nvidia-rtx-4080-super",
+     18.461538461538467
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "10G BIDI SFP+ Fiber Optic Transceiver, Tx1270nm / Rx1330nm, SMF 60KM, Compatible SFP Module (Commercial Temperature)",
+   "canonical": "10g bidi sfp+ fiber optic transceiver, tx1270nm / rx1330nm, smf 60km, compatible sfp module (commercial temperature)",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     21.05263157894737
+    ],
+    [
+     "nvidia-rtx-2060-super",
+     18.461538461538467
+    ],
+    [
+     "nvidia-rtx-4060-ti-8gb",
+     18.320610687022906
     ]
    ]
   },
@@ -1541,20 +1446,39 @@
   },
   {
    "source": "newegg",
-   "raw_name": "BIDI SFP 1.25G 60KM Tx1310nm / Rx1550nm Taiwan Optic Transmitter Module (Commercial Temperature)",
-   "canonical": "bidi sfp 1.25g 60km tx1310nm / rx1550nm taiwan optic transmitter module (commercial temperature)",
+   "raw_name": "BIDI SFP 1.25G 20KM Tx1550nm / Rx1310nm Taiwan Optic Transmitter Module (Commercial Temperature)",
+   "canonical": "bidi sfp 1.25g 20km tx1550nm / rx1310nm taiwan optic transmitter module (commercial temperature)",
    "candidates": [
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     21.42857142857143
-    ],
     [
      "nvidia-rtx-4070-ti-super",
      21.238938053097343
     ],
     [
-     "nvidia-rtx-2060-super",
-     20.0
+     "nvidia-rtx-3080-12gb",
+     20.18348623853211
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     19.64285714285714
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "BIDI SFP 1.25G 40KM Tx1550nm / Rx1310nm Taiwan Optic Transmitter Module (Commercial Temperature)",
+   "canonical": "bidi sfp 1.25g 40km tx1550nm / rx1310nm taiwan optic transmitter module (commercial temperature)",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     23.008849557522126
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     21.42857142857143
+    ],
+    [
+     "nvidia-rtx-3080-12gb",
+     20.18348623853211
     ]
    ]
   },
@@ -1693,64 +1617,77 @@
   },
   {
    "source": "newegg",
-   "raw_name": "FOR Grey Black Cooler Radiator for RTX4070 RTX4070Ti 2X Super 12G 16G",
-   "canonical": "for grey black cooler radiator for rtx4070 rtx4070ti 2x super 12g 16g",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "XFX Speedster SWFT105 Radeon RX 6400 Gaming Graphics Card with 4GB GDDR6, AMD RDNA 2 RX-64XL4SFG2",
-   "canonical": "xfx speedster swft105 rx 6400 gaming graphics card with 4gb gddr6, rdna 2 rx 64xl4sfg2",
+   "raw_name": "25G SFP28 BIDI Fiber Optic Transceiver, Tx1330nm / Rx1270nm, SMF 20KM, Compatible SFP Module (Commercial Temperature)",
+   "canonical": "25g sfp28 bidi fiber optic transceiver, tx1330nm / rx1270nm, smf 20km, compatible sfp module (commercial temperature)",
    "candidates": [
     [
-     "amd-rx-6600",
-     44.44444444444444
+     "nvidia-rtx-4070-ti-super",
+     19.40298507462687
     ],
     [
-     "amd-rx-6800",
-     44.44444444444444
+     "nvidia-rtx-2060-super",
+     16.793893129770993
     ],
     [
-     "amd-rx-7600",
-     44.44444444444444
+     "nvidia-rtx-2070-super",
+     16.793893129770993
     ]
    ]
   },
   {
    "source": "newegg",
-   "raw_name": "GTX1060-3GD5 GTX1050ti GA91S2H 6G game graphics card cooling double fan",
-   "canonical": "gtx1060 3gd5 gtx1050ti ga91s2h 6g game graphics card cooling double fan",
+   "raw_name": "FOR FOR Air Conditioner Wall-Mounted Sensor 20K RXN435KC RXB325LC Thermistor Temperature Sensor",
+   "canonical": "for for air conditioner wall mounted sensor 20k rxn435kc rxb325lc thermistor temperature sensor",
    "candidates": [
     [
-     "nvidia-rtx-5060-ti-8gb",
-     25.581395348837205
+     "nvidia-rtx-4070-ti-super",
+     25.742574257425744
     ],
     [
-     "nvidia-rtx-4060-ti-8gb",
-     23.25581395348837
+     "nvidia-rtx-2060-super",
+     22.448979591836732
     ],
     [
-     "nvidia-rtx-4060-ti-16gb",
-     22.98850574712644
+     "nvidia-rtx-2070-super",
+     22.448979591836732
     ]
    ]
   },
   {
    "source": "newegg",
-   "raw_name": "GTX1060-6GD5 GTX950 960 graphics card cooling double fan",
-   "canonical": "gtx1060 6gd5 gtx950 960 graphics card cooling double fan",
+   "raw_name": "C5PM2 LA-E361P VX5-591 VX5-591G I5-7300HQ I7-7700HQ GTX1050",
+   "canonical": "c5pm2 la e361p vx5 591 vx5 591g i5 7300hq i7 7700hq gtx1050",
    "candidates": [
     [
-     "nvidia-rtx-5060-ti-8gb",
-     33.80281690140845
+     "nvidia-rtx-4060-ti-16gb",
+     28.16901408450704
     ],
     [
-     "nvidia-rtx-4060-ti-8gb",
-     30.985915492957744
+     "nvidia-rtx-5060-ti-16gb",
+     28.16901408450704
+    ],
+    [
+     "nvidia-gtx-1080-ti",
+     27.272727272727266
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "LA-E911P AN515-51 A715-71 C5MMH/C7MMH I5-8300HQ GTX1050 4GB",
+   "canonical": "la e911p an515 51 a715 71 c5mmh/c7mmh i5 8300hq gtx1050 4gb",
+   "candidates": [
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     29.33333333333333
     ],
     [
      "nvidia-rtx-4060-ti-16gb",
-     30.555555555555557
+     26.66666666666667
+    ],
+    [
+     "nvidia-gtx-1080-ti",
+     25.714285714285708
     ]
    ]
   },
@@ -1775,20 +1712,20 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Pavilion 15-BC 15-AX Motherboard Mainboard L60212-601 DAG35NMB8C0 I5-9300H GTX1050 3G Graphic Working Perfect",
-   "canonical": "pavilion 15 bc 15 ax motherboard mainboard l60212 601 dag35nmb8c0 i5 9300h gtx1050 3g graphic working perfect",
+   "raw_name": "GALAXY GTX1060 6G P106 GTX960 graphics card cooling aluminum block fan",
+   "canonical": "galaxy gtx1060 6g p106 gtx960 graphics card cooling aluminum block fan",
    "candidates": [
     [
-     "nvidia-rtx-5060-ti-16gb",
-     24.59016393442623
-    ],
-    [
      "nvidia-rtx-4060-ti-16gb",
-     22.950819672131146
+     25.581395348837205
     ],
     [
-     "nvidia-rtx-5060-ti-8gb",
-     21.48760330578513
+     "nvidia-rtx-5060-ti-16gb",
+     25.581395348837205
+    ],
+    [
+     "intel-arc-a770",
+     21.686746987951807
     ]
    ]
   },
@@ -1832,9 +1769,22 @@
   },
   {
    "source": "newegg",
-   "raw_name": "15-ep 15T-EP Motherboard L97395-601 DA0G3FMBCD0 i9-10885H RTX2060 6G",
-   "canonical": "15-ep 15t-ep motherboard l97395-601 da0g3fmbcd0 i9-10885h rtx2060 6g",
-   "candidates": []
+   "raw_name": "Gaming 17-CD Motherboard FPC70 LA-H473P L58846-601 I7-9750H GTX1660TI 6GB Graphic",
+   "canonical": "gaming 17 cd motherboard fpc70 la h473p l58846 601 i7 9750h gtx1660ti 6gb graphic",
+   "candidates": [
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     28.865979381443296
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     26.80412371134021
+    ],
+    [
+     "intel-arc-a770",
+     25.531914893617028
+    ]
+   ]
   },
   {
    "source": "newegg",
@@ -1907,63 +1857,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "DAM00 LA-F541P Precision 5530 XPS 15 9570 Motherboard I7-8750 GTX1050TI 4G With Graphic 090HJ6 0PJWNT 0YYW9X",
-   "canonical": "dam00 la f541p precision 5530 xps 15 9570 motherboard i7 8750 gtx1050ti 4g with graphic 090hj6 0pjwnt 0yyw9x",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     20.967741935483872
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     20.799999999999997
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     19.512195121951223
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "15 Gaming 7567 Motherboard BBV00 LA-D993P 0KD43Y 0P84C9 0JG23N i5-7300HQ GTX1050TI With Graphic",
-   "canonical": "15 gaming 7567 motherboard bbv00 la d993p 0kd43y 0p84c9 0jg23n i5 7300hq gtx1050ti with graphic",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     23.63636363636364
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     23.63636363636364
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     23.42342342342343
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "m15 m17 Motherboard 0RI0N-AW-MB-12L 0WCNK6 0CNR45 I7-8750H GTX1060 6G",
-   "canonical": "m15 m17 motherboard 0ri0n aw mb 12l 0wcnk6 0cnr45 i7 8750h gtx1060 6g",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     25.882352941176464
-    ],
-    [
-     "intel-arc-a770",
-     24.390243902439025
-    ],
-    [
-     "nvidia-rtx-4070-super",
-     24.096385542168676
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "15 Gaming 7567 Motherboard BBV00 LA-D993P 0KD43Y 0P84C9 0JG23N i7-7700HQ GTX1050TI With Graphic",
    "canonical": "15 gaming 7567 motherboard bbv00 la d993p 0kd43y 0p84c9 0jg23n i7 7700hq gtx1050ti with graphic",
    "candidates": [
@@ -1978,25 +1871,6 @@
     [
      "nvidia-rtx-4070-ti-super",
      23.214285714285708
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "m15 m17 Motherboard 0RI0N-AW-MB-12L 0WCNK6 0CNR45 i7-8750H GTX1070 8G",
-   "canonical": "m15 m17 motherboard 0ri0n aw mb 12l 0wcnk6 0cnr45 i7 8750h gtx1070 8g",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     28.57142857142857
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     28.57142857142857
-    ],
-    [
-     "nvidia-rtx-4070-super",
-     24.096385542168676
     ]
    ]
   },
@@ -2027,45 +1901,26 @@
   },
   {
    "source": "newegg",
-   "raw_name": "m15 m17 Motherboard 0RI0B_MB_N18E 0900DH 01F1MV 0GW6VK 0TTKRP i7-8750H GTX1660TI",
-   "canonical": "m15 m17 motherboard 0ri0b_mb_n18e 0900dh 01f1mv 0gw6vk 0ttkrp i7 8750h gtx1660ti",
-   "candidates": [
-    [
-     "nvidia-rtx-3080",
-     23.655913978494624
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     23.15789473684211
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     23.15789473684211
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "m15 m17 Motherboard 0RI0B_MB_N18E 0900DH 01F1MV 0GW6VK 0TTKRP i7-8750H RTX2070 8G",
    "canonical": "m15 m17 motherboard 0ri0b_mb_n18e 0900dh 01f1mv 0gw6vk 0ttkrp i7-8750h rtx2070 8g",
    "candidates": []
   },
   {
    "source": "newegg",
-   "raw_name": "Envy x360 15-EW Motherboard N09659-601 IPA52 LA-M021P LA-M141P i7-1255U RTX2050 4GB",
-   "canonical": "envy x360 15 ew motherboard n09659 601 ipa52 la m021p la m141p i7 1255u rtx2050 4gb",
+   "raw_name": "Omen 15-DH Motherboard FPC54 LA-H482P L59767-601 L59769-601 L59764-601 i7-9750 GTX1660Ti 6G",
+   "canonical": "omen 15 dh motherboard fpc54 la h482p l59767 601 l59769 601 l59764 601 i7 9750 gtx1660ti 6g",
    "candidates": [
     [
-     "nvidia-rtx-4060-ti-16gb",
-     25.0
-    ],
-    [
      "nvidia-rtx-5060-ti-16gb",
-     25.0
+     22.22222222222223
     ],
     [
-     "amd-rx-6700-10gb",
-     23.913043478260875
+     "nvidia-rtx-4070-ti-super",
+     22.0
+    ],
+    [
+     "nvidia-rtx-2060-super",
+     20.618556701030926
     ]
    ]
   },
@@ -2073,6 +1928,107 @@
    "source": "newegg",
    "raw_name": "Omen 15-DH Motherboard FPC54 LA-H482P L59767-601 L59769-601 L59764-601 i7-9750H RTX2070 8G",
    "canonical": "omen 15-dh motherboard fpc54 la-h482p l59767-601 l59769-601 l59764-601 i7-9750h rtx2070 8g",
+   "candidates": []
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Fiber Optic Module 2.5G/1.25G Tx1490nm/Rx1310nm 7.5dbm Class c+++ GPON GEPON OLT SFP",
+   "canonical": "fiber optic module 2.5g/1.25g tx1490nm/rx1310nm 7.5dbm class c+++ gpon gepon olt sfp",
+   "candidates": [
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     20.0
+    ],
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     20.0
+    ],
+    [
+     "nvidia-rtx-3080-12gb",
+     18.55670103092784
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "For HP Memory 512MB xx RX8620/RX7620 A5198-60001",
+   "canonical": "for hp memory 512mb xx rx8620/rx7620 a5198 60001",
+   "candidates": [
+    [
+     "amd-rx-6700-10gb",
+     30.0
+    ],
+    [
+     "nvidia-rtx-3080-12gb",
+     29.508196721311478
+    ],
+    [
+     "nvidia-rtx-2060-super",
+     29.032258064516128
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "For HP RX7640 RX8640 Motherboard AB297-60602 AB297-60601 PCI-X I/O Board",
+   "canonical": "for hp rx7640 rx8640 motherboard ab297 60602 ab297 60601 pci x i/o board",
+   "candidates": [
+    [
+     "nvidia-rtx-4060-ti-8gb",
+     24.691358024691354
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     24.691358024691354
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     24.390243902439025
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "For HP RX4640 RP4440 minicomputer fan A6961-00044 A6961-00046-A",
+   "canonical": "for hp rx4640 rp4440 minicomputer fan a6961 00044 a6961 00046 a",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     27.02702702702703
+    ],
+    [
+     "nvidia-rtx-4070-super",
+     25.352112676056336
+    ],
+    [
+     "nvidia-rtx-4080-super",
+     25.352112676056336
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "For HP RX4640 RP4440 Small computer chassis fan A6961-00124 A6961-04087",
+   "canonical": "for hp rx4640 rp4440 small computer chassis fan a6961 00124 a6961 04087",
+   "candidates": [
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     24.691358024691354
+    ],
+    [
+     "nvidia-rtx-4070-ti-super",
+     24.390243902439025
+    ],
+    [
+     "nvidia-rtx-3080-12gb",
+     23.07692307692308
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "For HP RX6600 Minicomputer CPU Board AB464-60102 AB464-69102 AB463-2124D",
+   "canonical": "for hp rx6600 minicomputer cpu board ab464-60102 ab464-69102 ab463-2124d",
    "candidates": []
   },
   {
@@ -2178,6 +2134,25 @@
   },
   {
    "source": "newegg",
+   "raw_name": "PNY GeForce GTX 1070 Graphic Card - 1.51 GHz Core - 1.68 GHz Boost Clock - 8 GB GDDR5 - PCI Express 3.0 x16 - Dual Slot Space Required - 256 bit...",
+   "canonical": "pny gtx 1070 graphic card 1.51 ghz core 1.68 ghz boost clock 8gb gddr5 pci express 3.0 x16 dual slot space required 256 bit...",
+   "candidates": [
+    [
+     "nvidia-gtx-1080-ti",
+     42.857142857142854
+    ],
+    [
+     "nvidia-rtx-4060-ti-8gb",
+     33.33333333333333
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     33.33333333333333
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
    "raw_name": "NVIDIA GEFORCE GTX 1080 FOUNDERS EDITION",
    "canonical": "gtx 1080 founders edition",
    "candidates": [
@@ -2211,6 +2186,25 @@
     [
      "nvidia-rtx-2060",
      54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Nvidia GeForce GTX 1070 Founders Edition",
+   "canonical": "gtx 1070 founders edition",
+   "candidates": [
+    [
+     "nvidia-gtx-1080-ti",
+     55.55555555555556
+    ],
+    [
+     "nvidia-rtx-4070-ti-super",
+     52.38095238095238
+    ],
+    [
+     "nvidia-rtx-2070-super",
+     46.15384615384615
     ]
    ]
   },
@@ -2532,6 +2526,25 @@
   },
   {
    "source": "newegg",
+   "raw_name": "YAMAHA RAV477 RAV501 RAV504 RX-A730 RX-V675 RX-V773 remote",
+   "canonical": "yamaha rav477 rav501 rav504 rx a730 rx v675 rx v773 remote",
+   "candidates": [
+    [
+     "amd-rx-6600",
+     44.44444444444444
+    ],
+    [
+     "amd-rx-6800",
+     44.44444444444444
+    ],
+    [
+     "amd-rx-7600",
+     44.44444444444444
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
    "raw_name": "YAMAHA HTR-6068 RAV536 RX-A750 RX-V679 RX-V779 TSR-7790 remote",
    "canonical": "yamaha htr 6068 rav536 rx a750 rx v679 rx v779 tsr 7790 remote",
    "candidates": [
@@ -2703,25 +2716,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "YAMAHA RAV554 RX-A870 RX-A870BL ZW69520 remote",
-   "canonical": "yamaha rav554 rx a870 rx a870bl zw69520 remote",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "YAMAHA YHT-899U MT-8650 HTR-6066 RX-A730 RX-V675 remote",
    "canonical": "yamaha yht 899u mt 8650 htr 6066 rx a730 rx v675 remote",
    "candidates": [
@@ -2823,6 +2817,25 @@
   },
   {
    "source": "newegg",
+   "raw_name": "Spindle For Cub Cadet 19A40015 19B40012 19B40013 GTX2100 Tractors",
+   "canonical": "spindle for cub cadet 19a40015 19b40012 19b40013 gtx2100 tractors",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     31.707317073170728
+    ],
+    [
+     "nvidia-rtx-2060-super",
+     30.379746835443044
+    ],
+    [
+     "nvidia-rtx-2070-super",
+     30.379746835443044
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
    "raw_name": "PTO Switch For Cub Cadet LTX1050 GT3100 GT3200 GTX1054 GT1054 GT1554 Tractor Mowers",
    "canonical": "pto switch for cub cadet ltx1050 gt3100 gt3200 gtx1054 gt1054 gt1554 tractor mowers",
    "candidates": [
@@ -2845,25 +2858,6 @@
    "raw_name": "Original NEW Chicony 230W 20V 11.5A A17-230P1B For M. SI GE76 Raider 10UG/RTX3070",
    "canonical": "original new chicony 230w 20v 11.5a a17-230p1b for m. si ge76 raider 10ug/rtx3070",
    "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "2pcs/set PLA09215B12HH for EVGA GTX1050TI/1070/1080 4pin 0.55A Graphics fan",
-   "canonical": "2pcs/set pla09215b12hh for evga gtx1050ti/1070/1080 4pin 0.55a graphics fan",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     21.73913043478261
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     20.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     20.0
-    ]
-   ]
   },
   {
    "source": "newegg",
@@ -2905,50 +2899,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Barrow BS-ZOZ1080T-PA ZOTAC Plus GTX1080TI plug-in cold head",
-   "canonical": "barrow bs-zoz1080t-pa zotac plus gtx1080ti plug-in cold head",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Barrow BS-MSA1070I-PA MSI GTX1070 AERO ITX 8G OC full coverage graphics cold head",
-   "canonical": "barrow bs msa1070i pa msi gtx1070 aero itx 8g oc full coverage graphics cold head",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     20.83333333333333
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     20.83333333333333
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     20.618556701030926
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "BARROW BS-COG1050T-PA Colorful Tomahawk GTX1050Ti/1050 graphics card full coverage cold head",
-   "canonical": "barrow bs cog1050t pa colorful tomahawk gtx1050ti/1050 graphics card full coverage cold head",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     18.691588785046733
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     18.691588785046733
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     18.51851851851852
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "BARROW BS-MSD1060-PA MSI GTX1060 Dark Dragon Full Coverage Graphics Cold Head",
    "canonical": "barrow bs msd1060 pa msi gtx1060 dark dragon full coverage graphics cold head",
    "candidates": [
@@ -2965,24 +2915,6 @@
      17.204301075268816
     ]
    ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Barrow BS-COI2070-PA Colorful Flame God of War RTX2070 Full Coverage Graphics Cold Head Aurora",
-   "canonical": "barrow bs-coi2070-pa colorful flame god of war rtx2070 full coverage graphics cold head aurora",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Barrow BS-MSG2080M-PA, bloc d'eau graphique complet LRC 2.0 pour MSI RTX2080 GAMING X TRIO / SEA HAWK EK X",
-   "canonical": "barrow bs-msg2080m-pa, bloc d'eau graphique complet lrc 2.0 pour msi rtx2080 gaming x trio / sea hawk ek x",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "BARROW BS-GIG2080S-PA Gigabyte RTX 2080 SUPER Gaming OC Windforce GPU water cooling box with full coverage of GPU radiator",
-   "canonical": "barrow bs-gig2080s-pa gigabyte rtx 2080 super gaming oc windforce gpu water cooling box with full coverage of gpu radiator",
-   "candidates": []
   },
   {
    "source": "newegg",
@@ -3012,25 +2944,6 @@
     [
      "nvidia-rtx-4060-ti-8gb",
      20.202020202020208
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Backlit Keyboard For Gigabyte Sabre 15 Sabre 15 GTX1050 15 GTX1050TI Sabre 15 W8 G8 K8 15-G 15-K Sabre 17 German GR Black Frame",
-   "canonical": "backlit keyboard for gigabyte sabre 15 sabre 15 gtx1050 15 gtx1050ti sabre 15 w8 g8 k8 15 g 15 k sabre 17 german gr black frame",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     22.018348623853214
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     20.18348623853211
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     20.0
     ]
    ]
   },
@@ -3150,58 +3063,20 @@
   },
   {
    "source": "newegg",
-   "raw_name": "MSI Video Card GTX 1070 AERO 8G OC G1070AE8C Geforce GTX 1070 8GB GDDR5 256-Bit",
-   "canonical": "msi video card gtx 1070 aero 8g oc g1070ae8c gtx 1070 8gb gddr5 256 bit",
+   "raw_name": "MSI GTX 1080 SEA HAWK X GeForce GTX 1080 Graphic Card - 1.71 GHz Core - 1.85 GHz Boost Clock - 8 GB GDDR5X - PCI Express 3.0 x16 - 256 bit Bus...",
+   "canonical": "msi gtx 1080 sea hawk x gtx 1080 graphic card 1.71 ghz core 1.85 ghz boost clock 8gb gddr5x pci express 3.0 x16 256 bit bus...",
    "candidates": [
     [
      "nvidia-gtx-1080-ti",
-     42.857142857142854
+     84.21052631578948
     ],
     [
      "nvidia-rtx-4060-ti-8gb",
-     33.76623376623377
+     33.33333333333333
     ],
     [
      "nvidia-rtx-5060-ti-8gb",
-     33.76623376623377
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI GeForce GTX 1650 AERO ITX 4G OC Graphics Card [Domestic Authentic Distributor]",
-   "canonical": "msi gtx 1650 aero itx 4g oc graphics card [domestic authentic distributor]",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     26.966292134831463
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     26.966292134831463
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "PNY GeForce GTX 1650 4GB XLR8 Gaming Overclocked Edition Single Fan Graphics Card",
-   "canonical": "pny gtx 1650 4gb xlr8 gaming overclocked edition single fan graphics card",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     25.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     25.0
+     33.33333333333333
     ]
    ]
   },
@@ -3226,164 +3101,12 @@
   },
   {
    "source": "newegg",
-   "raw_name": "PNY GeForce GTX 1650 4GB XLR8 Gaming Overclocked Edition Graphics Card",
-   "canonical": "pny gtx 1650 4gb xlr8 gaming overclocked edition graphics card",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "intel-arc-a770",
-     26.66666666666667
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     25.974025974025977
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "EVGA GeForce GTX 1080 FTW2 GAMING, 8GB GDDR5X, iCX Technology - 9 Thermal Sensors & RGB LED G/P/M, Aysnch Fan, Optimized Airflow Design Graphics...",
-   "canonical": "evga gtx 1080 ftw2 gaming, 8gb gddr5x, icx technology 9 thermal sensors & rgb led g/p/m, aysnch fan, optimized airflow design graphics...",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     84.21052631578948
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     33.33333333333333
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     33.33333333333333
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "EVGA GeForce GTX 1080 FTW2 DT Gaming 8GB GDDR5X iCX - 9 Thermal Sensors & RGB G/P/M Graphic Cards (08G-P4-6684-KR)",
-   "canonical": "evga gtx 1080 ftw2 dt gaming 8gb gddr5x icx 9 thermal sensors & rgb g/p/m graphic cards (08g p4 6684 kr)",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     84.21052631578948
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     33.33333333333333
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     33.33333333333333
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GTX 1660 Super 6GB XLR8 Gaming OC Dual Fan",
-   "canonical": "gtx 1660 super 6gb xlr8 gaming oc dual fan",
-   "candidates": [
-    [
-     "nvidia-rtx-2060-super",
-     52.63157894736842
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     52.63157894736842
-    ],
-    [
-     "nvidia-rtx-2080-super",
-     52.63157894736842
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "PNY GeForce GTX 1660 Super 6GB Single Fan Graphics Card (VCG16606SSFPPB)",
-   "canonical": "pny gtx 1660 super 6gb single fan graphics card (vcg16606ssfppb)",
-   "candidates": [
-    [
-     "nvidia-rtx-2060-super",
-     52.63157894736842
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     52.63157894736842
-    ],
-    [
-     "nvidia-rtx-2080-super",
-     52.63157894736842
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "PNY GeForce GTX 1660 6GB XLR8 Gaming Overclocked Edition Graphics Card",
-   "canonical": "pny gtx 1660 6gb xlr8 gaming overclocked edition graphics card",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "intel-arc-a770",
-     26.66666666666667
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     25.974025974025977
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "EVGA GeForce GTX 1060 SC GAMING, ACX 2.0 (Single Fan), 6GB GDDR5, DX12 OSD Suppo",
-   "canonical": "evga gtx 1060 sc gaming, acx 2.0 (single fan), 6gb gddr5, dx12 osd suppo",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-2060-super",
-     25.581395348837205
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     25.287356321839084
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "ZOTAC GeForce GTX 1080 AMP! Edition, ZT-P10800C-10P, 8GB GDDR5X IceStorm Cooling, Metal Wraparound Carbon ExoArmor exterior, Ultra-wide 100mm Fans...",
    "canonical": "zotac gtx 1080 amp! edition, zt p10800c 10p, 8gb gddr5x icestorm cooling, metal wraparound carbon exoarmor exterior, ultra wide 100mm fans...",
    "candidates": [
     [
      "nvidia-gtx-1080-ti",
      84.21052631578948
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     33.33333333333333
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     33.33333333333333
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "EVGA NVIDIA GeForce GTX 1070 FTW2 DT GAMING 8GB GDDR5 DVI/HDMI/3DisplayPort",
-   "canonical": "evga gtx 1070 ftw2 dt gaming 8gb gddr5 dvi/hdmi/3displayport",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
     ],
     [
      "nvidia-rtx-4060-ti-8gb",
@@ -3411,25 +3134,6 @@
     [
      "nvidia-rtx-4060-ti-8gb",
      36.666666666666664
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Nvidia GeForce GTX 1070 Founders Edition",
-   "canonical": "gtx 1070 founders edition",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     55.55555555555556
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     52.38095238095238
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     46.15384615384615
     ]
    ]
   },
@@ -3549,25 +3253,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Asus ROG Strix GeForce GTX 1050 Ti 4GB GDDR5 PCIe 3.0 Graphics Card",
-   "canonical": "asus rog strix gtx 1050 ti 4gb gddr5 pcie 3.0 graphics card",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     70.58823529411765
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     35.13513513513513
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     34.21052631578948
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "ASUS Geforce GTX 1050Ti 4GB ROG STRIX OC Edition HDMI 2.0 DP 1.4 Gaming Graphics Card (STRIX-GTX1050TI-O4G-GAMING) Graphic Cards",
    "canonical": "asus gtx 1050ti 4gb rog strix oc edition hdmi 2.0 dp 1.4 gaming graphics card (strix gtx1050ti o4g gaming) graphic cards",
    "candidates": [
@@ -3625,63 +3310,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "MSI Video Card GTX 1060 GAMING X 6G G1060GX6 Geforce GTX 1060 6GB 192Bit PCI",
-   "canonical": "msi video card gtx 1060 gaming x 6g g1060gx6 gtx 1060 6gb 192bit pci",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     34.66666666666667
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     34.66666666666667
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI NVIDIA GEFORCE GTX 1060 6GT OCV1 6GB GDDR5 DVI/HDMI/DisplayPort pci-e Video",
-   "canonical": "msi gtx 1060 6gt ocv1 6gb gddr5 dvi/hdmi/displayport pci e video",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     30.379746835443044
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     30.379746835443044
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI Video Card GTX 1070 TI TITANIUM 8G G1070TT8 8GB GDDR5 256Bit 3xDisplayPort/",
-   "canonical": "msi video card gtx 1070 ti titanium 8g g1070tt8 8gb gddr5 256bit 3xdisplayport/",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     70.58823529411765
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     57.142857142857146
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     57.142857142857146
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "GEFORCE GTX 1060 FTW+ DT GAMING ACX 3.0 PCIE 3GB GDDR5 5PORT - 03G-P4-6365-KR",
    "canonical": "gtx 1060 ftw+ dt gaming acx 3.0 pcie 3gb gddr5 5port 03g p4 6365 kr",
    "candidates": [
@@ -3701,25 +3329,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "EVGA GeForce GTX 1060 SC GAMING, ACX 2.0 (Single Fan), 03G-P4-6162-KR, 3GB GDDR5",
-   "canonical": "evga gtx 1060 sc gaming, acx 2.0 (single fan), 03g p4 6162 kr, 3gb gddr5",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     25.287356321839084
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     25.287356321839084
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "Sapphire 11294-01-20G PULSE AMD Radeon RX 5700 8GB GDDR6 HDMI/3DisplayPort PCI-Express 4.0 Video Card",
    "canonical": "sapphire 11294 01 20g pulse rx 5700 8gb gddr6 hdmi/3displayport pci express 4.0 video card",
    "candidates": [
@@ -3734,25 +3343,6 @@
     [
      "amd-rx-7600",
      44.44444444444444
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "ASUS GeForce GTX 1060 3GB Dual-Fan OC Edition Graphics Card (DUAL-GTX1060-O3G)",
-   "canonical": "asus gtx 1060 3gb dual fan oc edition graphics card (dual gtx1060 o3g)",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     28.235294117647058
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     28.235294117647058
     ]
    ]
   },
@@ -3791,25 +3381,6 @@
     [
      "nvidia-rtx-2070-super",
      18.367346938775512
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "95mm 6Pin PLD10010B12HH FDC10U12D9-C for GTX1650 PHGTX1650-O4GD6-P Graphics Card",
-   "canonical": "95mm 6pin pld10010b12hh fdc10u12d9 c for gtx1650 phgtx1650 o4gd6 p graphics card",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     21.05263157894737
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     20.83333333333333
-    ],
-    [
-     "amd-rx-6950-xt",
-     20.0
     ]
    ]
   },
@@ -3874,6 +3445,25 @@
    "source": "newegg",
    "raw_name": "Areca ARC-1203-2i (2 Port internal PCIe 2.0 6Gbps SATA Hardware RAID Controller)",
    "canonical": "areca arc 1203 2i (2 port internal pcie 2.0 6gbps sata hardware raid controller)",
+   "candidates": [
+    [
+     "intel-arc-a580",
+     54.54545454545455
+    ],
+    [
+     "intel-arc-a750",
+     54.54545454545455
+    ],
+    [
+     "intel-arc-a770",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Areca ARC-1203-4i (4-Port internal PCIe 2.0 6Gbps SATA Hardware RAID Controller)",
+   "canonical": "areca arc 1203 4i (4 port internal pcie 2.0 6gbps sata hardware raid controller)",
    "candidates": [
     [
      "intel-arc-a580",
@@ -4138,25 +3728,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Aroma Housewares ARC-5200SB 2O2O Model Rice & Grain Cooker, Sauté, Slow Cook, Steam, Stew, Oatmeal, Risotto, Soup, 20 Cup 10 Cup uncooked,...",
-   "canonical": "aroma housewares arc 5200sb 2o2o model rice & grain cooker, sauté, slow cook, steam, stew, oatmeal, risotto, soup, 20 cup 10 cup uncooked,...",
-   "candidates": [
-    [
-     "intel-arc-a580",
-     54.54545454545455
-    ],
-    [
-     "intel-arc-a750",
-     54.54545454545455
-    ],
-    [
-     "intel-arc-a770",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "Aroma Housewares ARC-6106 Aroma Professional 6 Cups Uncooked Rice, Slow Cooker, Food Steamer, MultiCooker, Champagne",
    "canonical": "aroma housewares arc 6106 aroma professional 6 cups uncooked rice, slow cooker, food steamer, multicooker, champagne",
    "candidates": [
@@ -4171,25 +3742,6 @@
     [
      "intel-arc-a770",
      54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "AROMA Professional 12-Cup (Cooked) / 3Qt. Purple Clay Rice & Grain Multicooker (ARC-7206P)",
-   "canonical": "aroma professional 12 cup (cooked) / 3qt. purple clay rice & grain multicooker (arc 7206p)",
-   "candidates": [
-    [
-     "nvidia-rtx-2060-super",
-     23.07692307692308
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     23.07692307692308
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     22.429906542056074
     ]
    ]
   },
@@ -4258,25 +3810,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "For Thunderbot 911 E1 T1 S2 S1 S2B M2 911M-M1C 911M 911-M6C NL8E GTX1060 DFS531005PL0T FHDG BC07511LMSPAA 5V 0.5A",
-   "canonical": "for thunderbot 911 e1 t1 s2 s1 s2b m2 911m m1c 911m 911 m6c nl8e gtx1060 dfs531005pl0t fhdg bc07511lmspaa 5v 0.5a",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     21.48760330578513
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     20.33898305084746
-    ],
-    [
-     "nvidia-rtx-4070-super",
-     20.33898305084746
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "Intellinet Gigabit Fiber WDM Bi-Directional SFP Optical Transceiver Module, 1000Base-LX (LC) Single-Mode Port, 10 km (6.2 mi.), WDM (RX1310/TX1550)",
    "canonical": "intellinet gigabit fiber wdm bi directional sfp optical transceiver module, 1000base lx (lc) single mode port, 10 km (6.2 mi.), wdm (rx1310/tx1550)",
    "candidates": [
@@ -4310,6 +3843,25 @@
     [
      "nvidia-rtx-2070-super",
      15.28662420382166
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "LENOVO ThinkPad P15v Gen 3 15.6' FHD i9-12900H 2.3GHz NVIDIA RTX A2000 4GB 16GB RAM 512GB SSD Window11 Pro Black",
+   "canonical": "lenovo thinkpad p15v gen 3 15.6' fhd i9 12900h 2.3ghz rtx a2000 4gb 16gb ram 512gb ssd window11 pro black",
+   "candidates": [
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     66.66666666666666
+    ],
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     66.66666666666666
+    ],
+    [
+     "nvidia-rtx-2060",
+     54.54545454545455
     ]
    ]
   },
@@ -4353,25 +3905,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "OWC 64GB DDR5 5600 PC5-44800 CL46 2Rx4 288-pin 1.1V ECC Registered DIMM Memory RAM Module Upgrade Compatible with Fujitsu PRIMERGY RX2450 M2 RX2530...",
-   "canonical": "owc 64gb ddr5 5600 pc5 44800 cl46 2rx4 288 pin 1.1v ecc registered dimm memory ram module upgrade compatible with fujitsu primergy rx2450 m2 rx2530...",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     16.76646706586827
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     15.75757575757575
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     15.662650602409641
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "OWC 128GB DDR4 2666 PC4-21300 CL19 8Rx4 288-pin 1.2V ECC Registered DIMM Memory RAM Module Upgrade Compatible with Fujitsu PRIMERGY RX4770 M4",
    "canonical": "owc 128gb ddr4 2666 pc4 21300 cl19 8rx4 288 pin 1.2v ecc registered dimm memory ram module upgrade compatible with fujitsu primergy rx4770 m4",
    "candidates": [
@@ -4386,82 +3919,6 @@
     [
      "nvidia-rtx-2060-super",
      15.483870967741936
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "OWC 128GB DDR5 6400 PC5-51200 CL32 4Rx4 288-pin 1.1V ECC Registered DIMM Memory RAM Module Upgrade Compat with Fujitsu PRIMERGY RX2530 M8 RX2540 M8",
-   "canonical": "owc 128gb ddr5 6400 pc5 51200 cl32 4rx4 288 pin 1.1v ecc registered dimm memory ram module upgrade compat with fujitsu primergy rx2530 m8 rx2540 m8",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     17.5
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     17.5
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     17.391304347826093
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "OWC 32GB DDR5 6400 PC5-51200 CL32 1Rx4 288-pin 1.1V ECC Registered DIMM Memory RAM Module Upgrade Compat with Fujitsu PRIMERGY RX2530 M8 RX2540 M8",
-   "canonical": "owc 32gb ddr5 6400 pc5 51200 cl32 1rx4 288 pin 1.1v ecc registered dimm memory ram module upgrade compat with fujitsu primergy rx2530 m8 rx2540 m8",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     17.61006289308176
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     17.5
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     16.45569620253164
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "OWC 16GB DDR5 6400 PC5-51200 CL32 1Rx8 288-pin 1.1V ECC Registered DIMM Memory RAM Module Upgrade Compat with Fujitsu PRIMERGY RX2530 M8 RX2540 M8",
-   "canonical": "owc 16gb ddr5 6400 pc5 51200 cl32 1rx8 288 pin 1.1v ecc registered dimm memory ram module upgrade compat with fujitsu primergy rx2530 m8 rx2540 m8",
-   "candidates": [
-    [
-     "intel-arc-a770",
-     47.05882352941177
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     40.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     40.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "OWC 64GB DDR5 6400 PC5-51200 CL32 2Rx4 288-pin 1.1V ECC Registered DIMM Memory RAM Module Upgrade Compat with Fujitsu PRIMERGY RX2530 M8 RX2540 M8",
-   "canonical": "owc 64gb ddr5 6400 pc5 51200 cl32 2rx4 288 pin 1.1v ecc registered dimm memory ram module upgrade compat with fujitsu primergy rx2530 m8 rx2540 m8",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     17.5
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     16.45569620253164
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     16.45569620253164
     ]
    ]
   },
@@ -4505,20 +3962,27 @@
   },
   {
    "source": "newegg",
-   "raw_name": "90 Degree 16pin to 4x8pin PCI-e 12V WR for RTX4090",
-   "canonical": "90 degree 16pin to 4x8pin pci-e 12v wr for rtx4090",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "PLA09215B12H diameter 85mm hole pitch 42mm RTX2060 2070 Ultra OCV2 Vulcan graphics cooling fan",
-   "canonical": "pla09215b12h diameter 85mm hole pitch 42mm rtx2060 2070 ultra ocv2 vulcan graphics cooling fan",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
    "raw_name": "Aroma Professional ARC-1230R Cool Touch Glass Lid, Food Steamer, Slow Cooker, Multicooker with 11 Preset Functions, Steam Tray, Measuring Cup, Rice...",
    "canonical": "aroma professional arc 1230r cool touch glass lid, food steamer, slow cooker, multicooker with 11 preset functions, steam tray, measuring cup, rice...",
+   "candidates": [
+    [
+     "intel-arc-a580",
+     54.54545454545455
+    ],
+    [
+     "intel-arc-a750",
+     54.54545454545455
+    ],
+    [
+     "intel-arc-a770",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Aroma Housewares Professional Plus ARC-5000SB 20 Cup (Cooked) Digital Rice Cooker, Food Steamer, Slow Cooker, Stainless Exterior/Nonstick Pot,...",
+   "canonical": "aroma housewares professional plus arc 5000sb 20 cup (cooked) digital rice cooker, food steamer, slow cooker, stainless exterior/nonstick pot,...",
    "candidates": [
     [
      "intel-arc-a580",
@@ -4555,58 +4019,115 @@
   },
   {
    "source": "newegg",
-   "raw_name": "0D51CG For 17 R4 15 R3 Motherboard I7-7700HQ GTX1070",
-   "canonical": "0d51cg for 17 r4 15 r3 motherboard i7 7700hq gtx1070",
+   "raw_name": "Aroma Housewares Professional 8-Cups (Cooked) / 2Qt. 360° Induction Rice Cooker & Multicooker (ARC-7604), White",
+   "canonical": "aroma housewares professional 8 cups (cooked) / 2qt. 360° induction rice cooker & multicooker (arc 7604), white",
    "candidates": [
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     35.294117647058826
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     32.352941176470594
-    ],
     [
      "nvidia-rtx-4070-ti-super",
-     31.8840579710145
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Front 4K & Rear 1080p Dash Cam Custom for Lexus RX 2018 2019 2020 2021 2022 (Model B),RX 350 450h 350L F Sport Luxury,OEM Look, UHD 2160P...",
-   "canonical": "front 4k & rear 1080p dash cam custom for lexus rx 2018 2019 2020 2021 2022 (model b),rx 350 450h 350l f sport luxury,oem look, uhd 2160p...",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "8cm 8050 12V 0.47A GFB0812HHG RX2620 RX2600 sever case fan A7231-04033",
-   "canonical": "8cm 8050 12v 0.47a gfb0812hhg rx2620 rx2600 sever case fan a7231 04033",
-   "candidates": [
-    [
-     "amd-rx-6700-10gb",
-     26.829268292682926
+     20.3125
     ],
     [
      "nvidia-rtx-2060-super",
-     26.19047619047619
+     19.200000000000003
     ],
     [
      "nvidia-rtx-2070-super",
-     26.19047619047619
+     19.200000000000003
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Behringer EURORACK PRO RX1602 V2 Professional Multi-Purpose 16-Input Ultra-Low Noise Line Mixer",
+   "canonical": "behringer eurorack pro rx1602 v2 professional multi purpose 16 input ultra low noise line mixer",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     21.42857142857143
+    ],
+    [
+     "nvidia-rtx-2060-super",
+     20.18348623853211
+    ],
+    [
+     "nvidia-rtx-2070-super",
+     18.34862385321101
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Carte Mere NM-B191 W/ i7-7700HQ GTX 1050 4G For Y520 Y520-15IKBN Lapotop Motherboard Mainboard Tested & Working",
+   "canonical": "carte mere nm b191 w/ i7 7700hq gtx 1050 4g for y520 y520 15ikbn lapotop motherboard mainboard tested & working",
+   "candidates": [
+    [
+     "nvidia-gtx-1080-ti",
+     42.857142857142854
+    ],
+    [
+     "nvidia-rtx-4070-ti-super",
+     22.764227642276424
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     21.311475409836063
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Motherboard For Pavilion 15-cs0000 Series L34172-601 W/ i7-8565U GTX1050TI/4G Working",
+   "canonical": "motherboard for pavilion 15 cs0000 series l34172 601 w/ i7 8565u gtx1050ti/4g working",
+   "candidates": [
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     25.742574257425744
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     24.0
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     23.76237623762377
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "NB. Q7M11.001 NBQ7M11001 Compatible Replacement For Nitro 5 AN515-55-53AG Series Motherboard i5-10300H GTX1650 4GB GDDR6",
+   "canonical": "nb. q7m11.001 nbq7m11001 compatible replacement for nitro 5 an515 55 53ag series motherboard i5 10300h gtx1650 4gb gddr6",
+   "candidates": [
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     19.117647058823536
+    ],
+    [
+     "nvidia-rtx-4060-ti-8gb",
+     17.77777777777777
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     17.77777777777777
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "For M580VD X580VD I7-7700HQ Motherboard 2.8GHz GTX 1050 60NB0FL0-MB2010 Works ly",
+   "canonical": "for m580vd x580vd i7 7700hq motherboard 2.8ghz gtx 1050 60nb0fl0 mb2010 works ly",
+   "candidates": [
+    [
+     "nvidia-gtx-1080-ti",
+     42.857142857142854
+    ],
+    [
+     "nvidia-rtx-4060-ti-8gb",
+     25.263157894736835
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     25.263157894736835
     ]
    ]
   },
@@ -4669,6 +4190,12 @@
   },
   {
    "source": "newegg",
+   "raw_name": "64.31WH SQU-2002 battery for zero 2021 RTX3060",
+   "canonical": "64.31wh squ-2002 battery for zero 2021 rtx3060",
+   "candidates": []
+  },
+  {
+   "source": "newegg",
    "raw_name": "Rc30-0220 Battery For Razer Blade Pro 17Inch (2017) (2019) I7-7700Hk I7-7700Hq Gtx 1060 Gtx1060 Rz09-0220 Rz09-02202 Rz09-02202E75...",
    "canonical": "rc30 0220 battery for razer blade pro 17inch (2017) (2019) i7 7700hk i7 7700hq gtx 1060 gtx1060 rz09 0220 rz09 02202 rz09 02202e75...",
    "candidates": [
@@ -4726,20 +4253,39 @@
   },
   {
    "source": "newegg",
-   "raw_name": "GTX 1070 Ti graphics card casing and fan",
-   "canonical": "gtx 1070 ti graphics card casing and fan",
+   "raw_name": "Gains for RX5600XT graphics cards",
+   "canonical": "gains for rx5600xt graphics cards",
+   "candidates": [
+    [
+     "intel-arc-b570",
+     29.268292682926827
+    ],
+    [
+     "intel-arc-b580",
+     29.268292682926827
+    ],
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     28.57142857142857
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Graphics cards compatible with GTX 1060 ITX graphics cards",
+   "canonical": "graphics cards compatible with gtx 1060 itx graphics cards",
    "candidates": [
     [
      "nvidia-gtx-1080-ti",
-     70.58823529411765
+     42.857142857142854
     ],
     [
      "nvidia-rtx-4060-ti-8gb",
-     40.0
+     41.37931034482759
     ],
     [
      "nvidia-rtx-5060-ti-8gb",
-     40.0
+     41.37931034482759
     ]
    ]
   },
@@ -4802,66 +4348,28 @@
   },
   {
    "source": "newegg",
+   "raw_name": "FOR Fujitsu RX1330 RX2530 RX2540 LFF 3.5' Hot Swap HDD Tray Caddy Rahmen A3C40152045",
+   "canonical": "for fujitsu rx1330 rx2530 rx2540 lff 3.5' hot swap hdd tray caddy rahmen a3c40152045",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     23.76237623762377
+    ],
+    [
+     "nvidia-rtx-4070-super",
+     22.448979591836732
+    ],
+    [
+     "nvidia-rtx-4080-super",
+     22.448979591836732
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
    "raw_name": "For Rescuer R9000P2021 RTX3050/TI Fan radiator 5H40S20356",
    "canonical": "for rescuer r9000p2021 rtx3050/ti fan radiator 5h40s20356",
    "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "TX1310+ RX 1550Nm TTL Up To 4 Channel 2 Analog Video+ 2 TTL Data Over Fiber Optic Converter LC Optical Module",
-   "canonical": "tx1310+ rx 1550nm ttl up to 4 channel 2 analog video+ 2 ttl data over fiber optic converter lc optical module",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Image Transmission Module RX3364 Transmission Module Transmission And Reception Module",
-   "canonical": "image transmission module rx3364 transmission module transmission and reception module",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     29.508196721311478
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     29.508196721311478
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     29.032258064516128
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Video Receiver Module RX8200 1PCS 6G-8.2Ghz VRX FPV Analog Video Receiver Module SPI Mode",
-   "canonical": "video receiver module rx8200 1pcs 6g 8.2ghz vrx fpv analog video receiver module spi mode",
-   "candidates": [
-    [
-     "nvidia-rtx-3080-12gb",
-     22.5
-    ],
-    [
-     "nvidia-rtx-2060-super",
-     22.22222222222223
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     22.22222222222223
-    ]
-   ]
   },
   {
    "source": "newegg",
@@ -4922,20 +4430,20 @@
   },
   {
    "source": "newegg",
-   "raw_name": "RX2800 Mini Machine 10G Fiber Network Card AM225A AM255-67001 AM225-60001",
-   "canonical": "rx2800 mini machine 10g fiber network card am225a am255 67001 am225 60001",
+   "raw_name": "Dell Precision 7920 Rack Server, Dual Intel Xeon Gold 6246 (24 Cores Total), 256GB RAM, 4x 4TB 2.5' SSD, Raid 5, Nvidia RTX 4000 ADA 20GB Graphics,...",
+   "canonical": "dell precision 7920 rack server, dual xeon gold 6246 (24 cores total), 256gb ram, 4x 4tb 2.5' ssd, raid 5, rtx 4000 ada 20gb graphics,...",
    "candidates": [
     [
-     "amd-rx-6700-10gb",
-     25.882352941176464
+     "nvidia-rtx-2060",
+     54.54545454545455
     ],
     [
-     "nvidia-rtx-3080",
-     23.25581395348837
+     "nvidia-rtx-2070",
+     54.54545454545455
     ],
     [
-     "nvidia-rtx-4060-ti-16gb",
-     22.471910112359552
+     "nvidia-rtx-2080",
+     54.54545454545455
     ]
    ]
   },
@@ -4960,6 +4468,31 @@
   },
   {
    "source": "newegg",
+   "raw_name": "BARROW BS-GIG2080S-PA Gigabyte RTX 2080 SUPER Gaming OC Windforce GPU water cooling box with full coverage of GPU radiator",
+   "canonical": "barrow bs-gig2080s-pa gigabyte rtx 2080 super gaming oc windforce gpu water cooling box with full coverage of gpu radiator",
+   "candidates": []
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Barrow BS-MSA1070I-PA MSI GTX1070 AERO ITX 8G OC full coverage graphics cold head",
+   "canonical": "barrow bs msa1070i pa msi gtx1070 aero itx 8g oc full coverage graphics cold head",
+   "candidates": [
+    [
+     "nvidia-rtx-4060-ti-8gb",
+     20.83333333333333
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     20.83333333333333
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     20.618556701030926
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
    "raw_name": "For G3 G3-3579 3779 G5-5587 G3 3776 GTX1060 CPU Fan",
    "canonical": "for g3 g3 3579 3779 g5 5587 g3 3776 gtx1060 cpu fan",
    "candidates": [
@@ -4979,20 +4512,20 @@
   },
   {
    "source": "newegg",
-   "raw_name": "for SFP-25G-TX1270/RX1330-10km-SM-BIDI-BBU 25G SFP28 BIDI 1270Tx/1330Rx 10km Single Fiber LC SMF DOM",
-   "canonical": "for sfp 25g tx1270/rx1330 10km sm bidi bbu 25g sfp28 bidi 1270tx/1330rx 10km single fiber lc smf dom",
+   "raw_name": "for SFP-GE-LX-SM1550-BIDI 1.25G BIDI 20km TX1550/RX1310nm LC",
+   "canonical": "for sfp ge lx sm1550 bidi 1.25g bidi 20km tx1550/rx1310nm lc",
    "candidates": [
     [
-     "nvidia-rtx-4070-ti-super",
-     21.359223300970868
-    ],
-    [
-     "amd-rx-7900-gre",
-     20.618556701030926
+     "nvidia-rtx-3080-12gb",
+     26.470588235294116
     ],
     [
      "nvidia-rtx-2060-super",
-     20.0
+     26.086956521739125
+    ],
+    [
+     "nvidia-rtx-2070-super",
+     26.086956521739125
     ]
    ]
   },
@@ -5023,25 +4556,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "5.8G FPV Mini Audio Video Receiver Module RX5808 For FPV System RC Helicopter RC Parts",
-   "canonical": "5.8g fpv mini audio video receiver module rx5808 for fpv system rc helicopter rc parts",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     22.91666666666667
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     21.276595744680847
-    ],
-    [
-     "nvidia-rtx-2080-super",
-     19.354838709677423
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "for Legion y9000p 2025 Ultimate Edition RTX5090 fan L+R",
    "canonical": "for legion y9000p 2025 ultimate edition rtx5090 fan l+r",
    "candidates": []
@@ -5067,8 +4581,27 @@
   },
   {
    "source": "newegg",
-   "raw_name": "RAV540 Audio/Video Receiver Remote Control for RX-A850, RX-A860 (ZP60150)",
-   "canonical": "rav540 audio/video receiver remote control for rx a850, rx a860 (zp60150)",
+   "raw_name": "10G BIDI SFP+ Fiber Optic Transceiver, Tx1490nm / Rx1550nm, SMF 80KM, Compatible SFP Module (Commercial Temperature)",
+   "canonical": "10g bidi sfp+ fiber optic transceiver, tx1490nm / rx1550nm, smf 80km, compatible sfp module (commercial temperature)",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     21.05263157894737
+    ],
+    [
+     "nvidia-rtx-2080-super",
+     18.461538461538467
+    ],
+    [
+     "nvidia-rtx-4080-super",
+     18.461538461538467
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Replacement Remote Control for Yamaha AV Receiver RAV498 RAV494 RAV331 RAV334 WT92670 RX-V373 RX-A810 RX-A810BL HTR-4066 RX-V467 RX-V367 RX-V371...",
+   "canonical": "replacement remote control for yamaha av receiver rav498 rav494 rav331 rav334 wt92670 rx v373 rx a810 rx a810bl htr 4066 rx v467 rx v367 rx v371...",
    "candidates": [
     [
      "amd-rx-6600",
@@ -5086,47 +4619,41 @@
   },
   {
    "source": "newegg",
-   "raw_name": "RAV553 AV Receiver Remote Control for RX-A770, RX-V683 (ZW69510)",
-   "canonical": "rav553 av receiver remote control for rx a770, rx v683 (zw69510)",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "for SFP-GE-LX-SM1550-BIDI 1.25G BIDI 20km TX1550/RX1310nm LC",
-   "canonical": "for sfp ge lx sm1550 bidi 1.25g bidi 20km tx1550/rx1310nm lc",
+   "raw_name": "RT134012 RT134024 RX134024 Power Relay 12A 250VAC 4 Pins(RT134012)",
+   "canonical": "rt134012 rt134024 rx134024 power relay 12a 250vac 4 pins(rt134012)",
    "candidates": [
     [
      "nvidia-rtx-3080-12gb",
-     26.470588235294116
+     25.31645569620254
     ],
     [
-     "nvidia-rtx-2060-super",
-     26.086956521739125
+     "nvidia-rtx-3080",
+     25.31645569620254
     ],
     [
-     "nvidia-rtx-2070-super",
-     26.086956521739125
+     "nvidia-rtx-5060-ti-16gb",
+     24.390243902439025
     ]
    ]
   },
   {
    "source": "newegg",
-   "raw_name": "64.31WH SQU-2002 battery for zero 2021 RTX3060",
-   "canonical": "64.31wh squ-2002 battery for zero 2021 rtx3060",
-   "candidates": []
+   "raw_name": "5.8G FPV Mini Audio Video Receiver Module RX5808 For FPV System RC Helicopter RC Parts",
+   "canonical": "5.8g fpv mini audio video receiver module rx5808 for fpv system rc helicopter rc parts",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     22.91666666666667
+    ],
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     21.276595744680847
+    ],
+    [
+     "nvidia-rtx-2080-super",
+     19.354838709677423
+    ]
+   ]
   },
   {
    "source": "newegg",
@@ -5206,46 +4733,8 @@
   },
   {
    "source": "newegg",
-   "raw_name": "3.3G RX3364-CPB FPV Image Transmission Module Analog Audio & Video Receiver Module Electronic Kit",
-   "canonical": "3.3g rx3364 cpb fpv image transmission module analog audio & video receiver module electronic kit",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     19.04761904761905
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     19.04761904761905
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     18.691588785046733
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "OEM Yamaha Remote Control Specifically for Yamaha HTR6065, HTR-6065, RXA720, RX-A720",
    "canonical": "oem yamaha remote control specifically for yamaha htr6065, htr 6065, rxa720, rx a720",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Microphone Compatible with Yamaha Model Numbers HTR-6090, HTR-6190, HTR-6290, RX-A2000, RX-V1400, RX-V1500",
-   "canonical": "microphone compatible with yamaha model numbers htr 6090, htr 6190, htr 6290, rx a2000, rx v1400, rx v1500",
    "candidates": [
     [
      "amd-rx-6600",
@@ -5296,25 +4785,6 @@
     [
      "nvidia-rtx-4080-super",
      16.98113207547169
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Antenna Compatible with Yamaha Model Numbers HTR-4068, HTR-6068, RX-A1050, RX-A1060, RX-A1070, RX-A2050, RX-A3050",
-   "canonical": "antenna compatible with yamaha model numbers htr 4068, htr 6068, rx a1050, rx a1060, rx a1070, rx a2050, rx a3050",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
     ]
    ]
   },
@@ -5529,82 +4999,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "RAV336 WT92720US Replace Remote for Yamaha AV Receiver RX-A700 RX-V667 RX-A700BL HTR-6063 Sub Remote RAV337 RAV338",
-   "canonical": "rav336 wt92720us replace remote for yamaha av receiver rx a700 rx v667 rx a700bl htr 6063 sub remote rav337 rav338",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GTX1050TI GeForce GTX 1050 Ti 4GB Phoenix Fan Edition Graphics Card",
-   "canonical": "gtx1050ti gtx 1050 ti 4gb phoenix fan edition graphics card",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     70.58823529411765
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     32.432432432432435
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     32.432432432432435
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GAMING GeForce GTX 1060 3GB GDRR5 192-bit HDCP Support DirectX 12 Dual Fan VR Ready OC Graphics Card (GTX 1060 ARMOR 3G OC)",
-   "canonical": "gaming gtx 1060 3gb gdrr5 192 bit hdcp support directx 12 dual fan vr ready oc graphics card (gtx 1060 armor 3g oc)",
-   "candidates": [
-    [
-     "nvidia-gtx-1080-ti",
-     42.857142857142854
-    ],
-    [
-     "nvidia-rtx-2060-super",
-     19.354838709677423
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     19.200000000000003
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GeForce Dual-GTX1050TI-O4G OC Edition 4GB GDDR5 PCI-Express Graphics Card",
-   "canonical": "dual gtx1050ti o4g oc edition 4gb gddr5 pci express graphics card",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     26.829268292682926
-    ],
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     25.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     24.691358024691354
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "RC30-0248 Battery Replacement for Razer Blade Advanced 15 2018 2019 2020 2021 RTX 2060 2070 2080 RZ09-02385 RZ09-02386 RZ09-02386E92 RZ09-02486...",
    "canonical": "rc30-0248 battery replacement for razer blade advanced 15 2018 2019 2020 2021 rtx 2060 2070 2080 rz09-02385 rz09-02386 rz09-02386e92 rz09-02486...",
    "candidates": []
@@ -5625,25 +5019,6 @@
     [
      "nvidia-rtx-4060-ti-8gb",
      22.22222222222223
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "uyuy TX+RX 2CH 20KM TTL Optical Module Kits DC 5.5-26V Optical Terminal Module TX 1310 RX 1550nm",
-   "canonical": "uyuy tx+rx 2ch 20km ttl optical module kits dc 5.5 26v optical terminal module tx 1310 rx 1550nm",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
     ]
    ]
   },
@@ -5706,25 +5081,6 @@
   },
   {
    "source": "newegg",
-   "raw_name": "1PCS RX8200 6G-8.2GHz VRX FPV Video Receiver Module with SPI 1.2~0.6V RSSI Output Dip Switch Support 16 Frequency Points",
-   "canonical": "1pcs rx8200 6g 8.2ghz vrx fpv video receiver module with spi 1.2~0.6v rssi output dip switch support 16 frequency points",
-   "candidates": [
-    [
-     "nvidia-rtx-2060-super",
-     19.40298507462687
-    ],
-    [
-     "nvidia-rtx-2080-super",
-     19.40298507462687
-    ],
-    [
-     "nvidia-rtx-4070-ti-super",
-     18.978102189781026
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "MM238RW 4.9G 5.8G 6.0G FPV Image Transmission Open Source Receiving SPI High Sensitivity Replacement RX5808",
    "canonical": "mm238rw 4.9g 5.8g 6.0g fpv image transmission open source receiving spi high sensitivity replacement rx5808",
    "candidates": [
@@ -5741,31 +5097,6 @@
      20.967741935483872
     ]
    ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "RX8200 6G-8.2G Analog Video Transmission Module FPV High Sensitivity Clear Signal SPI RSSI Receiver",
-   "canonical": "rx8200 6g 8.2g analog video transmission module fpv high sensitivity clear signal spi rssi receiver",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-8gb",
-     17.54385964912281
-    ],
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     17.54385964912281
-    ],
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     17.391304347826093
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "RTX2060 6G Display card GV N2060WF2OC 6GD",
-   "canonical": "rtx2060 6g display card gv n2060wf2oc 6gd",
-   "candidates": []
   },
   {
    "source": "newegg",
@@ -5807,28 +5138,40 @@
   },
   {
    "source": "newegg",
-   "raw_name": "Replacement Remote Control Universal for Yamaha RX-V871 RAV444 WW51160 RX-V575 RAV334 WT92700 HTR-5066 RX-A810 RAV290 WR00240 RX-V665 RX-V765...",
-   "canonical": "replacement remote control universal for yamaha rx v871 rav444 ww51160 rx v575 rav334 wt92700 htr 5066 rx a810 rav290 wr00240 rx v665 rx v765...",
-   "candidates": [
-    [
-     "amd-rx-6600",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-6800",
-     44.44444444444444
-    ],
-    [
-     "amd-rx-7600",
-     44.44444444444444
-    ]
-   ]
+   "raw_name": "Slim 245W AC Charger for Lenovo Legion Pro 5 16IAX10H RTX5070Ti 16' Legion 5 15IRX10 RTX 5060 LOQ 17IRX10 Yoga Pro 9 16IAH10 Legion 7 16IAX10...",
+   "canonical": "slim 245w ac charger for lenovo legion pro 5 16iax10h rtx5070ti 16' legion 5 15irx10 rtx 5060 loq 17irx10 yoga pro 9 16iah10 legion 7 16iax10...",
+   "candidates": []
+  },
+  {
+   "source": "newegg",
+   "raw_name": "FOR Grey Black Cooler Radiator for RTX4070 RTX4070Ti 2X Super 12G 16G",
+   "canonical": "for grey black cooler radiator for rtx4070 rtx4070ti 2x super 12g 16g",
+   "candidates": []
   },
   {
    "source": "newegg",
    "raw_name": "200W AC Charger Fit for Asus TUF F15 F17 A15 A17 Dash F15 FX516 FA506 FA507 FX506 FX507 FX706 FX707 FA706 FA707 i5 i7 RTX3050 3050Ti 3060 3070 4050...",
    "canonical": "200w ac charger fit for asus tuf f15 f17 a15 a17 dash f15 fx516 fa506 fa507 fx506 fx507 fx706 fx707 fa706 fa707 i5 i7 rtx3050 3050ti 3060 3070 4050...",
    "candidates": []
+  },
+  {
+   "source": "newegg",
+   "raw_name": "For APISTEK GA92S2U PFTC GTX 10800 DC 12V 0.46A Dia 85mm 4-Wire Server Frameless Fan",
+   "canonical": "for apistek ga92s2u pftc gtx 10800 dc 12v 0.46a dia 85mm 4 wire server frameless fan",
+   "candidates": [
+    [
+     "nvidia-gtx-1080-ti",
+     42.857142857142854
+    ],
+    [
+     "nvidia-rtx-4070-ti-super",
+     25.742574257425744
+    ],
+    [
+     "nvidia-rtx-4080-super",
+     24.48979591836735
+    ]
+   ]
   },
   {
    "source": "newegg",
@@ -5876,38 +5219,52 @@
   },
   {
    "source": "newegg",
-   "raw_name": "ASUS Dual GeForce RTX 5060 Ti Graphics Card DUAL-RTX5060TI-O8G",
-   "canonical": "asus dual rtx 5060 ti graphics card dual rtx5060ti o8g",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "ASUS T1 GeForce RTX 5060 Ti Graphics Card T1-RTX5060TI-O8G-GAMING",
-   "canonical": "asus t1 rtx 5060 ti graphics card t1 rtx5060ti o8g gaming",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
+   "raw_name": "Cooler Master Elite 502 ATX High Airflow Minimalist PC Case, 410mm GPU Max, Compatible RTX 5090 RX 7090 XT, 360mm AIO Max, Type C, Tempered Glass,...",
+   "canonical": "cooler master elite 502 atx high airflow minimalist pc case, 410mm gpu max, compatible rtx 5090 rx 7090 xt, 360mm aio max, type c, tempered glass,...",
+   "candidates": []
   },
   {
    "source": "newegg",
    "raw_name": "PNY RTX 4000 Ada VCNRTX4000ADA-PB 20GB 20GB 160-bit GDDR6 PCI Express 4.0 x16 Graphics Card",
    "canonical": "pny rtx 4000 ada vcnrtx4000ada pb 20gb 20gb 160 bit gddr6 pci express 4.0 x16 graphics card",
+   "candidates": [
+    [
+     "nvidia-rtx-2060",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2070",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2080",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Open Box - PNY RTX 4000 Ada VCNRTX4000ADA-PB 20GB 20GB 160-bit GDDR6 PCI Express 4.0 x16 Graphics Card",
+   "canonical": "open box pny rtx 4000 ada vcnrtx4000ada pb 20gb 20gb 160 bit gddr6 pci express 4.0 x16 graphics card",
+   "candidates": [
+    [
+     "nvidia-rtx-2060",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2070",
+     54.54545454545455
+    ],
+    [
+     "nvidia-rtx-2080",
+     54.54545454545455
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "PNY RTX 4500 VCNRTX4500ADA-PB 24GB 192-bit GDDR6 PCI Express 4.0 x16 Graphics Card",
+   "canonical": "pny rtx 4500 vcnrtx4500ada pb 24gb 192 bit gddr6 pci express 4.0 x16 graphics card",
    "candidates": [
     [
      "nvidia-rtx-2060",
@@ -5944,102 +5301,8 @@
   },
   {
    "source": "newegg",
-   "raw_name": "PNY RTX 2000E ADA VCNRTX2000ADAS-LLP 16GB 128-bit GDDR6 PCI Express 4.0 x8 Graphics Card",
-   "canonical": "pny rtx 2000e ada vcnrtx2000adas llp 16gb 128 bit gddr6 pci express 4.0 x8 graphics card",
-   "candidates": [
-    [
-     "nvidia-rtx-4060-ti-16gb",
-     66.66666666666666
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     66.66666666666666
-    ],
-    [
-     "nvidia-rtx-2060",
-     54.54545454545455
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI Gaming GeForce RTX 5060 Ti Graphics Card RTX 5060 Ti 16G GAMING TRIO OC",
-   "canonical": "msi gaming rtx 5060 ti graphics card rtx 5060 ti 16g gaming trio oc",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI Gaming GeForce RTX 5060 Ti Graphics Card RTX 5060 Ti 16G GAMING OC",
-   "canonical": "msi gaming rtx 5060 ti graphics card rtx 5060 ti 16g gaming oc",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "MSI Ventus GeForce RTX 5060 Ti Graphics Card RTX 5060 Ti 16G VENTUS 3X OC",
    "canonical": "msi ventus rtx 5060 ti graphics card rtx 5060 ti 16g ventus 3x oc",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI Ventus GeForce RTX 5060 Ti Graphics Card RTX 5060 Ti 16G VENTUS 2X OC PLUS",
-   "canonical": "msi ventus rtx 5060 ti graphics card rtx 5060 ti 16g ventus 2x oc plus",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI Gaming GeForce RTX 5060 Ti Graphics Card RTX 5060 Ti 8G GAMING TRIO OC",
-   "canonical": "msi gaming rtx 5060 ti graphics card rtx 5060 ti 8g gaming trio oc",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI SHADOW GeForce RTX 5060 Ti Graphics Card RTX 5060 Ti 16G SHADOW 2X OC PLUS",
-   "canonical": "msi shadow rtx 5060 ti graphics card rtx 5060 ti 16g shadow 2x oc plus",
    "candidates": [
     [
      "nvidia-rtx-5060-ti-8gb",
@@ -6068,8 +5331,8 @@
   },
   {
    "source": "newegg",
-   "raw_name": "ZOTAC Twin Edge OC GeForce RTX 5060 Ti Video Card ZT-B50620H-10A",
-   "canonical": "zotac twin edge oc rtx 5060 ti video card zt b50620h 10a",
+   "raw_name": "Open Box - ZOTAC Twin Edge OC GeForce RTX 5060 Ti Video Card ZT-B50620H-10A",
+   "canonical": "open box zotac twin edge oc rtx 5060 ti video card zt b50620h 10a",
    "candidates": [
     [
      "nvidia-rtx-5060-ti-8gb",
@@ -6080,6 +5343,12 @@
      100.0
     ]
    ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Open Box - ZOTAC GAMING GeForce RTX 5060 SOLO ZT-B50600G-10A",
+   "canonical": "open box - zotac gaming geforce rtx 5060 solo zt-b50600g-10a",
+   "candidates": []
   },
   {
    "source": "newegg",
@@ -6102,38 +5371,23 @@
   },
   {
    "source": "newegg",
-   "raw_name": "GIGABYTE AERO GeForce RTX 5060 Ti Graphics Card GV-N506TAERO OC-16GD",
-   "canonical": "gigabyte aero rtx 5060 ti graphics card gv n506taero oc 16gd",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GIGABYTE Gaming GeForce RTX 5060 Ti Graphics Card GV-N506TGAMING OC-16GD",
-   "canonical": "gigabyte gaming rtx 5060 ti graphics card gv n506tgaming oc 16gd",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
    "raw_name": "GIGABYTE Eagle GeForce RTX 5060 Ti Graphics Card GV-N506TEAGLEOC ICE-16GD",
    "canonical": "gigabyte eagle rtx 5060 ti graphics card gv n506teagleoc ice 16gd",
+   "candidates": [
+    [
+     "nvidia-rtx-5060-ti-8gb",
+     100.0
+    ],
+    [
+     "nvidia-rtx-5060-ti-16gb",
+     100.0
+    ]
+   ]
+  },
+  {
+   "source": "newegg",
+   "raw_name": "GIGABYTE Eagle GeForce RTX 5060 Ti Graphics Card GV-N506TEAGLE OC-16GD",
+   "canonical": "gigabyte eagle rtx 5060 ti graphics card gv n506teagle oc 16gd",
    "candidates": [
     [
      "nvidia-rtx-5060-ti-8gb",
@@ -6162,8 +5416,8 @@
   },
   {
    "source": "newegg",
-   "raw_name": "GIGABYTE AERO GeForce RTX 5060 Ti Graphics Card GV-N506TAERO OC-8GD",
-   "canonical": "gigabyte aero rtx 5060 ti graphics card gv n506taero oc 8gd",
+   "raw_name": "Open Box - GIGABYTE AERO GeForce RTX 5060 Ti Graphics Card GV-N506TAERO OC-8GD",
+   "canonical": "open box gigabyte aero rtx 5060 ti graphics card gv n506taero oc 8gd",
    "candidates": [
     [
      "nvidia-rtx-5060-ti-8gb",
@@ -6179,21 +5433,6 @@
    "source": "newegg",
    "raw_name": "GIGABYTE Gaming GeForce RTX 5060 Ti Graphics Card GV-N506TGAMING OC-8GD",
    "canonical": "gigabyte gaming rtx 5060 ti graphics card gv n506tgaming oc 8gd",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GIGABYTE Eagle GeForce RTX 5060 Ti Graphics Card GV-N506TEAGLEOC ICE-8GD",
-   "canonical": "gigabyte eagle rtx 5060 ti graphics card gv n506teagleoc ice 8gd",
    "candidates": [
     [
      "nvidia-rtx-5060-ti-8gb",
@@ -6237,82 +5476,20 @@
   },
   {
    "source": "newegg",
-   "raw_name": "GIGABYTE WindForce GeForce RTX 5060 Ti Graphics Card GV-N506TWF2-8GD",
-   "canonical": "gigabyte windforce rtx 5060 ti graphics card gv n506twf2 8gd",
+   "raw_name": "Synology 12-Bay Rackmount Storage Expansion Unit RX1223RP (Diskless)",
+   "canonical": "synology 12 bay rackmount storage expansion unit rx1223rp (diskless)",
    "candidates": [
     [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
+     "nvidia-rtx-4060-ti-16gb",
+     23.80952380952381
     ],
     [
      "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GIGABYTE Eagle GeForce RTX 5060 Ti Graphics Card GV-N506TEAGLEMAX OC-8GD",
-   "canonical": "gigabyte eagle rtx 5060 ti graphics card gv n506teaglemax oc 8gd",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
+     23.80952380952381
     ],
     [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GIGABYTE AORUS GeForce RTX 5060 Ti Graphics card AORUS RTX 5060 TI AI BOX",
-   "canonical": "gigabyte aorus rtx 5060 ti graphics card aorus rtx 5060 ti ai box",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GIGABYTE AORUS GeForce RTX 5060 Graphics AORUS GeForce RTX 5060 ARI",
-   "canonical": "gigabyte aorus geforce rtx 5060 graphics aorus geforce rtx 5060 ari",
-   "candidates": []
-  },
-  {
-   "source": "newegg",
-   "raw_name": "GIGABYTE Eagle GeForce RTX 5060 Ti Graphics Card GV-N506TEAGLEMAX OC-16GD",
-   "canonical": "gigabyte eagle rtx 5060 ti graphics card gv n506teaglemax oc 16gd",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "MSI Ventus GeForce RTX 5060 Ti Graphics Card RTX 5060 Ti 8G VENTUS 3X OC",
-   "canonical": "msi ventus rtx 5060 ti graphics card rtx 5060 ti 8g ventus 3x oc",
-   "candidates": [
-    [
-     "nvidia-rtx-5060-ti-8gb",
-     100.0
-    ],
-    [
-     "nvidia-rtx-5060-ti-16gb",
-     100.0
+     "nvidia-rtx-4060-ti-8gb",
+     21.686746987951807
     ]
    ]
   },
@@ -6327,6 +5504,25 @@
    "raw_name": "Phanteks Glacier G4090 GIGABYTE for GIGABYTE AORUS MASTER / GAMING RTX 4090, Nickel-Plated copper block, Acrylic, Aluminum Cover plate,...",
    "canonical": "phanteks glacier g4090 gigabyte for gigabyte aorus master / gaming rtx 4090, nickel-plated copper block, acrylic, aluminum cover plate,...",
    "candidates": []
+  },
+  {
+   "source": "newegg",
+   "raw_name": "Quartet ARC2414 Magnetic Dry Erase Board, Painted Steel, 14 x 24, White/Aluminum Frame",
+   "canonical": "quartet arc2414 magnetic dry erase board, painted steel, 14 x 24, white/aluminum frame",
+   "candidates": [
+    [
+     "nvidia-rtx-4070-ti-super",
+     21.359223300970868
+    ],
+    [
+     "nvidia-rtx-4060-ti-8gb",
+     17.821782178217816
+    ],
+    [
+     "nvidia-rtx-4060-ti-16gb",
+     17.647058823529406
+    ]
+   ]
   },
   {
    "source": "newegg",
@@ -6382,25 +5578,6 @@
     [
      "nvidia-rtx-4060-ti-8gb",
      19.801980198019805
-    ]
-   ]
-  },
-  {
-   "source": "newegg",
-   "raw_name": "Open Box - Vivotek RX9502 32-Channel Video Receiver",
-   "canonical": "open box vivotek rx9502 32 channel video receiver",
-   "candidates": [
-    [
-     "nvidia-rtx-4070-ti-super",
-     24.24242424242425
-    ],
-    [
-     "nvidia-rtx-2060-super",
-     22.22222222222223
-    ],
-    [
-     "nvidia-rtx-2070-super",
-     22.22222222222223
     ]
    ]
   }
