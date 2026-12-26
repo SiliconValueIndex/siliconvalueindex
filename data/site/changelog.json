@@ -1,5 +1,79 @@
 [
  {
+  "run_id": "gh-51977476072",
+  "generated_at": "2026-12-26T16:46:05Z",
+  "added_gpus": [],
+  "removed_gpus": [],
+  "price_changes": [
+   {
+    "gpu_id": "nvidia-rtx-2080-ti",
+    "from": 895.0,
+    "to": 1259.0,
+    "pct": 40.7
+   },
+   {
+    "gpu_id": "amd-rx-9070",
+    "from": 739.99,
+    "to": 949.99,
+    "pct": 28.4
+   },
+   {
+    "gpu_id": "nvidia-rtx-5070-ti",
+    "from": 1179.99,
+    "to": 1449.99,
+    "pct": 22.9
+   },
+   {
+    "gpu_id": "amd-rx-9070-xt",
+    "from": 899.99,
+    "to": 1045.0,
+    "pct": 16.1
+   },
+   {
+    "gpu_id": "amd-rx-7900-xtx",
+    "from": 1799.0,
+    "to": 1999.99,
+    "pct": 11.2
+   },
+   {
+    "gpu_id": "nvidia-rtx-3060",
+    "from": 439.99,
+    "to": 399.99,
+    "pct": -9.1
+   },
+   {
+    "gpu_id": "nvidia-rtx-5060",
+    "from": 459.99,
+    "to": 499.99,
+    "pct": 8.7
+   },
+   {
+    "gpu_id": "nvidia-rtx-3070",
+    "from": 645.0,
+    "to": 699.0,
+    "pct": 8.4
+   },
+   {
+    "gpu_id": "nvidia-rtx-5070",
+    "from": 859.99,
+    "to": 909.99,
+    "pct": 5.8
+   },
+   {
+    "gpu_id": "nvidia-rtx-5080",
+    "from": 1799.99,
+    "to": 1899.99,
+    "pct": 5.6
+   }
+  ],
+  "benchmark_suite_changed": false,
+  "unresolved_count": 274,
+  "notes": [
+   "Newegg: 67 valid of 117 observations",
+   "Manual overrides applied: 2"
+  ]
+ },
+ {
   "run_id": "gh-39508179808",
   "generated_at": "2026-10-20T22:27:22Z",
   "added_gpus": [],
